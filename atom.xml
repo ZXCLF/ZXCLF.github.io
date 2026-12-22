@@ -9,7 +9,7 @@
   <link href="https://zxclf.us.ci/atom.xml" rel="self"/>
   <rights>All rights reserved 2026, zxclf</rights>
   <title>ZXCLF | Blog</title>
-  <updated>2026-12-21T11:27:02.133Z</updated>
+  <updated>2026-12-22T13:43:09.851Z</updated>
   <entry>
     <author>
       <name>zxclf</name>
@@ -22,7 +22,7 @@
     <published>2026-12-20T12:00:00.000Z</published>
     <summary>本文分析 MediaTek（MTK）下载代理（Download Agent, DA）中 HeapBait 一类堆利用漏洞从第二阶段 DA（DA2）向第一阶段 DA（DA1）的迁移</summary>
     <title>MediaTek 下载代理堆利用（HeapBait）的迁移与原语复用分析</title>
-    <updated>2026-12-21T11:27:02.133Z</updated>
+    <updated>2026-12-22T13:43:09.851Z</updated>
   </entry>
   <entry>
     <author>
